@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors -->
+    <color name="primary_navy">#0F172A</color>
+    <color name="primary_navy_dark">#020617</color>
+    <color name="primary_blue">#2563EB</color>
+    <color name="primary_blue_light">#3B82F6</color>
+    <color name="primary_blue_subtle">#EFF6FF</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_app">#F8FAFC</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_input">#F1F5F9</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_subtle">#94A3B8</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <!-- Planned / Draft -->
+    <color name="status_planned_bg">#E0F2FE</color>
+    <color name="status_planned_text">#0369A1</color>
+
+    <!-- Completed / Approved -->
+    <color name="status_completed_bg">#DCFCE7</color>
+    <color name="status_completed_text">#15803D</color>
+
+    <!-- Cancelled / Rejected -->
+    <color name="status_cancelled_bg">#FEE2E2</color>
+    <color name="status_cancelled_text">#B91C1C</color>
+
+    <!-- Warning / Overlap -->
+    <color name="status_warning_bg">#FEF3C7</color>
+    <color name="status_warning_border">#F59E0B</color>
+    <color name="status_warning_text">#B45309</color>
+
+    <!-- Sent / Pending -->
+    <color name="status_sent_bg">#F3E8FF</color>
+    <color name="status_sent_text">#6B21A8</color>
+
+    <!-- Standard Neutrals -->
+    <color name="divider_color">#E2E8F0</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

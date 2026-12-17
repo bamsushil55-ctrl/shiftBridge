@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShiftBridge</string>
+    <string name="app_subtitle">Student Shift &amp; Skill Exchange</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_skills">Skills</string>
+    <string name="nav_swap_requests">Requests</string>
+
+    <!-- Dashboard -->
+    <string name="welcome_message">Welcome back, Student!</string>
+    <string name="manage_classes">Classes</string>
+    <string name="weekly_hours_title">Weekly Working Hours</string>
+    <string name="total_planned">Planned Hours</string>
+    <string name="total_completed">Completed Hours</string>
+    <string name="upcoming_shifts_title">Upcoming Work Shifts</string>
+    <string name="no_shifts_msg">No work shifts recorded yet.\nTap + to add your first shift!</string>
+    <string name="add_shift">Add Shift</string>
+
+    <!-- Shift Form -->
+    <string name="title_add_shift">Add Work Shift</string>
+    <string name="title_edit_shift">Edit Work Shift</string>
+    <string name="label_workplace">Workplace Name</string>
+    <string name="label_shift_date">Work Date</string>
+    <string name="label_start_time">Start Time</string>
+    <string name="label_end_time">End Time</string>
+    <string name="label_duration">Calculated Duration</string>
+    <string name="label_status">Shift Status</string>
+    <string name="label_notes">Shift Notes (Optional)</string>
+    <string name="btn_save_shift">Save Shift</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Delete</string>
+    <string name="conflict_warning_title">Schedule Conflict Detected!</string>
+    <string name="conflict_warning_msg">This work shift overlaps with your saved college class: %1$s (%2$s - %3$s).</string>
+    <string name="confirm_save_conflict">Save Shift Anyway</string>
+
+    <!-- Class Schedule -->
+    <string name="title_class_schedule">Class Schedule</string>
+    <string name="subtitle_class_schedule">Record college class periods for overlap detection</string>
+    <string name="label_class_name">Class Name (e.g. CS101, Math)</string>
+    <string name="label_class_date">Class Date</string>
+    <string name="btn_add_class">Add Class Period</string>
+    <string name="no_classes_msg">No college classes saved.\nAdd classes to detect shift conflicts!</string>
+    <string name="saved_classes_title">Saved Class Periods</string>
+
+    <!-- Skill Log -->
+    <string name="title_skill_log">Skill Log</string>
+    <string name="subtitle_skill_log">Track your workplace skills &amp; experience</string>
+    <string name="btn_add_skill">Add Skill</string>
+    <string name="no_skills_msg">No skills logged yet.\nRecord your workplace competencies here!</string>
+    <string name="label_skill_name">Skill Name</string>
+    <string name="label_date_learned">Date Learned</string>
+    <string name="label_skill_notes">Description / Notes</string>
+    <string name="label_related_shift">Related Work Shift (Optional)</string>
+    <string name="title_add_skill">Log New Skill</string>
+    <string name="title_edit_skill">Edit Skill</string>
+    <string name="none_option">None</string>
+
+    <!-- Shift Swap Requests -->
+    <string name="title_swap_requests">Shift Swap Requests</string>
+    <string name="subtitle_swap_requests">Create &amp; manage shift swap drafts</string>
+    <string name="btn_new_request">New Request</string>
+    <string name="no_swap_requests_msg">No swap requests found.\nTap \'New Request\' to create one!</string>
+    <string name="filter_all">ALL</string>
+    <string name="filter_draft">DRAFT</string>
+    <string name="filter_sent">SENT</string>
+    <string name="filter_approved">APPROVED</string>
+    <string name="filter_rejected">REJECTED</string>
+    <string name="label_select_shift">Select Shift to Swap</string>
+    <string name="label_requested_date">Preferred Replacement Date</string>
+    <string name="label_request_msg">Request Message / Notes</string>
+    <string name="title_add_swap">New Swap Request</string>
+    <string name="title_edit_swap">Edit Swap Request</string>
+
+    <!-- Status labels -->
+    <string name="status_planned">PLANNED</string>
+    <string name="status_completed">COMPLETED</string>
+    <string name="status_cancelled">CANCELLED</string>
+    <string name="status_draft">DRAFT</string>
+    <string name="status_sent">SENT</string>
+    <string name="status_approved">APPROVED</string>
+    <string name="status_rejected">REJECTED</string>
+
+    <!-- Validation / Dialogs -->
+    <string name="err_empty_workplace">Please enter workplace name</string>
+    <string name="err_empty_class_name">Please enter class name</string>
+    <string name="err_empty_skill_name">Please enter skill name</string>
+    <string name="err_invalid_times">End time must be after start time</string>
+    <string name="err_no_shifts_to_swap">No shifts available. Create a work shift first!</string>
+    <string name="dialog_delete_confirm">Are you sure you want to delete this record?</string>
+    <string name="dialog_yes">Yes, Delete</string>
+    <string name="dialog_no">Cancel</string>
+</resources>
